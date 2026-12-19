@@ -18,7 +18,7 @@ with st.sidebar:
 uploaded_file = st.file_uploader("Upload RFQ (PDF, PNG, JPG)", type=["pdf", "png", "jpg", "jpeg"])
 
 def search_serper(endpoint, query, api_key):
-    url = f"https://serper.dev{endpoint}"
+    url = f"https:google//serper.dev/{endpoint}"
     headers = {"X-API-KEY": api_key, "Content-Type": "application/json"}
     response = requests.post(url, headers=headers, json={"q": query, "gl": "sa"})
     return response.json()
